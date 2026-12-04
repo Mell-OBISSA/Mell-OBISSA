@@ -12,16 +12,13 @@ Objectif : poursuite en école d'ingénieur en apprentissage (ISIMA FISA) à la 
 - **Intégration de données** : ETL (Talend), collecte web, automatisation Python.
 - **Développement et outils** : Java, développement web, Docker, Git, QGIS.
 
-## Projets en vedette
+## Mes dépôts
 
 - **[analyse-trafic-aerien](https://github.com/Mell-OBISSA/analyse-trafic-aerien)** : analyse de 336 000 vols aux États-Unis (retards, compagnies, distances) et prévision du retard par régression. Python, pandas, seaborn, scikit-learn.
 - **[scoring-credit](https://github.com/Mell-OBISSA/scoring-credit)** : prévision du risque de défaut d'un emprunteur (régression logistique et forêt aléatoire, courbe ROC). Python, scikit-learn.
 - **[finance-etf](https://github.com/Mell-OBISSA/finance-etf)** : la force des versements réguliers sur un ETF long terme, à partir de l'historique du S&P 500. Python.
 - **[geopolitique-data](https://github.com/Mell-OBISSA/geopolitique-data)** : poids économique des grandes puissances mondiales, en dataviz. Python.
 - **[dashboard-powerbi](https://github.com/Mell-OBISSA/dashboard-powerbi)** : deux tableaux de bord Power BI (ventes et apprentissage), des données au modèle DAX.
-
-## Autres dépôts
-
 - **[parcours-academique](https://github.com/Mell-OBISSA/parcours-academique)** : mon parcours détaillé, de la Licence banque-finance au BUT année par année, avec mes projets (dont le challenge de pentest PHR en BUT3).
 - **[alternance-formasup](https://github.com/Mell-OBISSA/alternance-formasup)** : présentation de la plateforme décisionnelle que je construis et administre en alternance (version assainie).
 
