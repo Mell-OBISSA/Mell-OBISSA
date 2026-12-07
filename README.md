@@ -2,7 +2,7 @@
 
 Étudiant en 3e année de BUT Sciences des Données (parcours Visualisation et Conception d'Outils Décisionnels) à l'IUT Clermont Auvergne, site d'Aurillac. Alternant Data, BI et DevOps chez FormaSup Auvergne. Je transforme des données en informations claires et utiles pour appuyer la décision.
 
-Objectif : poursuite en école d'ingénieur en apprentissage (ISIMA FISA) à la rentrée 2027.
+Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027.
 
 ## Compétences
 
