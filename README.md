@@ -20,7 +20,7 @@ Objectif : poursuite en école d'ingénieur en apprentissage (ISIMA FISA) à la 
 - **[geopolitique-data](https://github.com/Mell-OBISSA/geopolitique-data)** : poids économique des grandes puissances mondiales, en dataviz. Python.
 - **[dashboard-powerbi](https://github.com/Mell-OBISSA/dashboard-powerbi)** : deux tableaux de bord Power BI (ventes et apprentissage), des données au modèle DAX.
 - **[parcours-academique](https://github.com/Mell-OBISSA/parcours-academique)** : mon parcours détaillé, de la Licence banque-finance au BUT année par année, avec mes projets (dont le challenge de pentest PHR en BUT3).
-- **[alternance-formasup](https://github.com/Mell-OBISSA/alternance-formasup)** : présentation de la plateforme décisionnelle que je construis et administre en alternance (version assainie).
+- **[alternance-formasup](https://github.com/Mell-OBISSA/alternance-formasup)** : présentation de la plateforme décisionnelle que j'administre et fais évoluer en alternance, après l'avoir reprise de ma prédécesseure (version assainie).
 
 ## Parcours
 
