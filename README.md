@@ -26,7 +26,7 @@ Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027
 
 ## Parcours
 
-- BUT Sciences des Données, IUT d'Aurillac (2024 - en cours), DUT obtenu (120 crédits).
+- BUT Sciences des Données, IUT Clermont Auvergne, site d'Aurillac (2024 - en cours), DUT obtenu (120 crédits).
 - Licence professionnelle Banque, Finances et Assurances Digitales, E.H.T, Brazzaville (2020 - 2023).
 - Alternant Data, BI et DevOps, FormaSup Auvergne (depuis 2026).
 
