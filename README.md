@@ -7,10 +7,11 @@ Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027
 ## Compétences
 
 - **Analyse et statistiques** : Python (pandas, NumPy, scikit-learn), R, statistique descriptive et inférentielle, régression, classification, séries chronologiques.
+- **Data mining (R)** : k plus proches voisins, arbres de décision, régression logistique, LDA et QDA, bayésien naïf, validation croisée, bootstrap et bagging.
 - **Visualisation et BI** : Power BI, Apache Superset, matplotlib, seaborn.
-- **Bases de données** : SQL, PostgreSQL, MySQL / MariaDB, modélisation et entrepôt de données.
+- **Bases de données** : SQL, PostgreSQL, MySQL / MariaDB, MongoDB (migration d'une base relationnelle vers du NoSQL), modélisation et entrepôt de données.
 - **Intégration de données** : ETL (Talend), collecte web, automatisation Python.
-- **Développement et outils** : Java, développement web, Docker, Git, QGIS.
+- **Développement et outils** : Java, développement web (FastAPI, JavaScript, Chart.js), modélisation UML, Docker, Git, QGIS.
 
 ## Mes dépôts
 
@@ -20,6 +21,7 @@ Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027
 - **[geopolitique-data](https://github.com/Mell-OBISSA/geopolitique-data)** : poids économique des grandes puissances mondiales, en dataviz. Python.
 - **[dashboard-powerbi](https://github.com/Mell-OBISSA/dashboard-powerbi)** : deux tableaux de bord Power BI (ventes et apprentissage), des données au modèle DAX.
 - **[parcours-academique](https://github.com/Mell-OBISSA/parcours-academique)** : mon parcours détaillé, de la Licence banque-finance au BUT année par année, avec mes projets (dont le challenge de pentest PHR en BUT3).
+- **[root-me](https://github.com/Mell-OBISSA/root-me)** : ma démarche sur les challenges Root-Me (catégorie Web-Client), sans flags ni mots de passe, dans le prolongement de ma SAE de pentest.
 - **[alternance-formasup](https://github.com/Mell-OBISSA/alternance-formasup)** : présentation de la plateforme décisionnelle que j'administre et fais évoluer en alternance, après l'avoir reprise de ma prédécesseure (version assainie).
 
 ## Parcours
@@ -27,6 +29,10 @@ Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027
 - BUT Sciences des Données, IUT d'Aurillac (2024 - en cours), DUT obtenu (120 crédits).
 - Licence professionnelle Banque, Finances et Assurances Digitales, E.H.T, Brazzaville (2020 - 2023).
 - Alternant Data, BI et DevOps, FormaSup Auvergne (depuis 2026).
+
+## Open Badge
+
+[<img src="Open_badge_UCA.png" height="18">](https://moodle2026.uca.fr/badges/badge.php?hash=167ea8bef8e7dbf6c13307c6ba5ef8e97661ad45) Open Badge UCA « Ouverture Internationale », niveau 1, Université Clermont Auvergne (décembre 2026). [Voir le badge](https://moodle2026.uca.fr/badges/badge.php?hash=167ea8bef8e7dbf6c13307c6ba5ef8e97661ad45)
 
 ## À propos de ce portfolio
 
