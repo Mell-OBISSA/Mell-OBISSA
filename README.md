@@ -41,4 +41,5 @@ Les projets présentés ici ont été réalisés pendant mes études ou sur mon 
 ## Contact
 
 - Courriel : mellobissa7@gmail.com
+- Téléphone : +33 6 27 77 91 06
 - Localisation : Aurillac et Clermont-Ferrand, France
