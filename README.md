@@ -1,5 +1,7 @@
 # Mell Florda OBISSA
 
+**Mon portfolio : [mell-obissa.github.io](https://mell-obissa.github.io)** | projets, parcours et CV à télécharger
+
 Étudiant en 3e année de BUT Sciences des Données (parcours Visualisation et Conception d'Outils Décisionnels) à l'IUT Clermont Auvergne, site d'Aurillac. Alternant Data, BI et DevOps chez FormaSup Auvergne. Je transforme des données en informations claires et utiles pour appuyer la décision.
 
 Objectif : poursuite en école d'ingénieur en apprentissage à la rentrée 2027.
@@ -42,4 +44,5 @@ Les projets présentés ici ont été réalisés pendant mes études ou sur mon 
 
 - Courriel : mellobissa7@gmail.com
 - Téléphone : +33 6 27 77 91 06
+- Portfolio : https://mell-obissa.github.io
 - Localisation : Aurillac et Clermont-Ferrand, France
